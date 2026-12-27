@@ -54,7 +54,7 @@ const TOPICS = [
     label: "Copilot Coding Agent",
     stars: 4,
     note: "Delivery agents: important, crowded",
-    match: /coding agent|copilot agent|agent sessions?\b|agentic autofix/i,
+    match: /coding agent|copilot agent|agent sessions?\b|agentic autofix|\bagent skill\b.*\b(github copilot|claude code|codex|cursor)\b/i,
   },
   { id: "code-review", label: "Copilot Code Review", stars: 4, note: "Delivery agents", match: /copilot code review/i },
   {
